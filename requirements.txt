@@ -1,0 +1,53 @@
+# --- Core Multi-Agent & LLM Framework ---
+
+langgraph>=0.2.60
+
+langgraph-checkpoint-sqlite>=2.0.1
+
+langchain>=0.3.14
+
+langchain-core>=0.3.28
+
+langchain-groq>=0.2.3
+
+langchain-community>=0.3.14
+
+
+
+# --- Data Validation & Environment ---
+
+pydantic>=2.10.4
+
+python-dotenv>=1.0.1
+
+
+
+# --- Backend API (FastAPI) ---
+
+fastapi>=0.115.6
+
+uvicorn[standard]>=0.34.0
+
+httpx>=0.28.1
+
+
+
+# --- Frontend UI (Streamlit) ---
+
+streamlit>=1.41.1
+
+
+
+# --- RAG Knowledge Base (Bonus Feature) ---
+
+chromadb>=0.5.23
+
+sentence-transformers>=3.3.1
+
+pypdf>=5.1.0
+
+
+
+# --- PDF Report Export (Bonus Feature) ---
+
+fpdf2>=2.8.2
